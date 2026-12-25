@@ -18,6 +18,27 @@ A **production-ready, full-stack AI Research Assistant** built with Streamlit, L
 | **DevOps** | Dockerfile · Docker Compose · GitHub Actions CI/CD |
 
 ---
+## 📸 Screenshots
+
+### 1. PDF Upload and Processing
+![PDF Upload](assets/screenshots/193515_redacted.png)
+
+### 2. Document Summarization
+![Document Summarization](assets/screenshots/193612_redacted.png)
+
+### 3. Key Insights
+![Key Insights](assets/screenshots/193639_redacted.png)
+
+### 4. Deep Research
+![Deep Research](assets/screenshots/193716_redacted.png)
+
+### 5. Chat with Documents
+![Chat with Documents](assets/screenshots/194024_redacted.png)
+
+### 6. AI-Generated Recommendations
+![AI Recommendations](assets/screenshots/194107_redacted.png)
+
+---
 
 ## 🏗️ Architecture
 
