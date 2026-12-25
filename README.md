@@ -216,7 +216,7 @@ pytest tests/ -v --cov=.
 
 ## 📄 License
 
-MIT License — see `LICENSE` file.
+No license specified. All rights reserved.
 
 ---
 
